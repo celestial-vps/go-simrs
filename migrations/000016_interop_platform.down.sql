@@ -1,0 +1,11 @@
+DROP VIEW IF EXISTS v_integration_summary;
+DROP FUNCTION IF EXISTS fn_hospital_indicators(DATE, DATE);
+DROP TABLE IF EXISTS offline_sync_queue CASCADE;
+DROP TABLE IF EXISTS digital_signatures CASCADE;
+DROP TABLE IF EXISTS report_definitions CASCADE;
+DROP TABLE IF EXISTS notifications CASCADE;
+DROP TABLE IF EXISTS notification_templates CASCADE;
+DROP TABLE IF EXISTS sisrute_referrals CASCADE;
+DROP TABLE IF EXISTS sirs_reports CASCADE;
+DROP TABLE IF EXISTS satusehat_resource_maps CASCADE;
+DROP TABLE IF EXISTS integration_logs CASCADE;

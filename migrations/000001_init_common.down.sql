@@ -1,0 +1,7 @@
+DROP TABLE IF EXISTS attachments CASCADE;
+DROP TABLE IF EXISTS app_settings CASCADE;
+DROP TABLE IF EXISTS hospital_profile CASCADE;
+DROP FUNCTION IF EXISTS next_doc_number(TEXT, TEXT, TEXT, INT);
+DROP TABLE IF EXISTS number_sequences CASCADE;
+DROP FUNCTION IF EXISTS attach_updated_at_triggers();
+DROP FUNCTION IF EXISTS set_updated_at() CASCADE;

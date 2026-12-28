@@ -1,0 +1,30 @@
+﻿go : C:\Users\wesly\go\pkg\mod\golang.org\x\crypto@v0.31.0\sha3\sha3.go:13:2: missing go.sum entry for module 
+providing package golang.org/x/sys/cpu (imported by golang.org/x/crypto/sha3); to add:
+At line:1 char:27
++ $env:GOTOOLCHAIN='local'; go build ./... 2>&1 | Out-File build.log -E ...
++                           ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\wesly\.../sha3); to add::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+	go get golang.org/x/crypto/sha3@v0.31.0
+C:\Users\wesly\go\pkg\mod\github.com\go-playground\validator\v10@v10.20.0\baked_in.go:23:2: missing go.sum entry for 
+module providing package golang.org/x/text/language (imported by github.com/go-playground/validator/v10); to add:
+	go get github.com/go-playground/validator/v10@v10.20.0
+C:\Users\wesly\go\pkg\mod\golang.org\x\net@v0.25.0\idna\idna10.0.0.go:25:2: missing go.sum entry for module providing 
+package golang.org/x/text/secure/bidirule (imported by golang.org/x/net/idna); to add:
+	go get golang.org/x/net/idna@v0.25.0
+C:\Users\wesly\go\pkg\mod\golang.org\x\net@v0.25.0\idna\idna10.0.0.go:26:2: missing go.sum entry for module providing 
+package golang.org/x/text/unicode/bidi (imported by golang.org/x/net/idna); to add:
+	go get golang.org/x/net/idna@v0.25.0
+C:\Users\wesly\go\pkg\mod\golang.org\x\net@v0.25.0\idna\idna10.0.0.go:27:2: missing go.sum entry for module providing 
+package golang.org/x/text/unicode/norm (imported by golang.org/x/net/idna); to add:
+	go get golang.org/x/net/idna@v0.25.0
+C:\Users\wesly\go\pkg\mod\github.com\jackc\pgx\v5@v5.5.5\pgconn\auth_scram.go:27:2: missing go.sum entry for module 
+providing package golang.org/x/text/secure/precis (imported by github.com/jackc/pgx/v5/pgconn); to add:
+	go get github.com/jackc/pgx/v5/pgconn@v5.5.5
+C:\Users\wesly\go\pkg\mod\github.com\jackc\puddle\v2@v2.2.1\pool.go:11:2: missing go.sum entry for module providing 
+package golang.org/x/sync/semaphore (imported by github.com/jackc/puddle/v2); to add:
+	go get github.com/jackc/puddle/v2@v2.2.1
+C:\Users\wesly\go\pkg\mod\gorm.io\gorm@v1.25.12\schema\naming.go:11:2: missing go.sum entry for module providing 
+package golang.org/x/text/cases (imported by gorm.io/gorm/schema); to add:
+	go get gorm.io/gorm/schema@v1.25.12

@@ -1,0 +1,12 @@
+DROP FUNCTION IF EXISTS fn_release_doctor_fees_for_registration(BIGINT);
+DROP TABLE IF EXISTS payroll_bank_file_lines CASCADE;
+DROP TABLE IF EXISTS payroll_bank_files CASCADE;
+DROP TABLE IF EXISTS doctor_fee_transactions CASCADE;
+DROP TABLE IF EXISTS payroll_slip_items CASCADE;
+DROP TABLE IF EXISTS payroll_slips CASCADE;
+DROP TABLE IF EXISTS payroll_periods CASCADE;
+DROP TABLE IF EXISTS employee_payroll_components CASCADE;
+DROP TABLE IF EXISTS payroll_components CASCADE;
+DROP TABLE IF EXISTS pph21_progressive_brackets CASCADE;
+DROP TABLE IF EXISTS pph21_ter_rates CASCADE;
+DROP TABLE IF EXISTS ptkp_values CASCADE;
